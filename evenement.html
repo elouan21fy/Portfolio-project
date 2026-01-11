@@ -5,15 +5,18 @@
   <meta charset="utf-8">
   <title>ÉVÉNEMENT — Elouan’s Portfolio</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
   <header>
     <nav>
-      <h1><a href="index.html">Elouan’s Portfolio</a></h1>
       <ul>
         <li><a href="index.html">Mon travail</a></li>
         <li><a href="contact.html">Me contacter</a></li>
+      </ul>
+      <h1><a href="index.html">Elouan’s Portfolio</a></h1>
+      <ul>
         <li><a href="https://www.instagram.com/eniluap1904">Instagram</a></li>
         <li><a href="https://www.tiktok.com/@eniluap1904">TikTok</a></li>
       </ul>
@@ -21,8 +24,7 @@
   </header>
 
   <main>
-    <section>
-      <h2>ÉVÉNEMENT</h2>
+    <section class="gallery-grid">
       <figure>
         <img src="images/evenement/142A5938.jpg" alt="prof yoga au piano">
       </figure>
@@ -46,12 +48,22 @@
       </figure>
     </section>
 
-    <section>
-      <h2>Vous aimerez peut-être également</h2>
-      <ul>
-        <li><a href="architecture.html">Architecture</a></li>
-        <li><a href="automobile.html">Automobile</a></li>
-      </ul>
+    <h2>Vous aimerez peut-être également</h2>
+    <section class="related-gallery">
+
+      <a href="automobile.html" class="gallery-card">
+        <img src="images/automobile/142A5447crop 2.JPG" alt="e36 plage">
+
+        <div class="gallery-overlay">
+          <h2>AUTOMOBILE</h2>
+        </div>
+      </a>
+      <a href="architecture.html" class="gallery-card">
+        <img src="images/architecture/142A4003.jpg" alt="chien villa">
+        <div class="gallery-overlay">
+          <h2>ARCHITECTURE</h2>
+        </div>
+      </a>
     </section>
   </main>
 

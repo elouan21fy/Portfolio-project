@@ -1,17 +1,25 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Elouan's Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elouan's Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet"> 
+  <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
   <header>
     <nav>
-      <h1><a href="index.html">Elouan's Portfolio</a></h1>
       <ul>
         <li><a href="index.html">Mon travail</a></li>
         <li><a href="contact.html">Me contacter</a></li>
+      </ul>
+      <h1><a href="index.html">Elouan's Portfolio</a></h1>
+      <ul>
         <li><a href="https://www.instagram.com/eniluap1904">Instagram</a></li>
         <li><a href="https://www.tiktok.com/@eniluap1904">TikTok</a></li>
       </ul>
@@ -20,15 +28,31 @@
 </body>
 
 <main>
-    <section>
-        <h2><article><a href="architecture.html">Architecture</a></article></h2>
-        <h2><article><a href="automobile.html">Automobile</a></article></h2>
-        <h2><article><a href="evenement.html">Événement</a></article></h2>
-    </section>
+  <section class="home-gallery">
+    <a href="automobile.html" class="gallery-card">
+      <img src="images/automobile/142A5447crop 2.JPG" alt="e36 plage">
+
+      <div class="gallery-overlay">
+        <h2>AUTOMOBILE</h2>
+      </div>
+    </a>
+    <a href="evenement.html" class="gallery-card">
+      <img src="images/evenement/142A6610 2.jpg" alt="discours anniversaire">
+
+      <div class="gallery-overlay">
+        <h2>ÉVÉNEMENT</h2>
+      </div>
+    </a>
+        <a href="architecture.html" class="gallery-card">
+      <img src="images/architecture/142A4003.jpg" alt="chien villa">
+
+      <div class="gallery-overlay">
+        <h2>ARCHITECTURE</h2>
+      </div>
+    </a>
+  </section>
 </main>
 
-
-
 <footer>
-    <p>&copy; 2026 Elouan's Portfolio</p>
+  <p>&copy; 2026 Elouan's Portfolio</p>
 </footer>
