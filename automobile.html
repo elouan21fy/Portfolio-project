@@ -5,75 +5,87 @@
   <meta charset="utf-8">
   <title>Automobile — Elouan’s Portfolio</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
   <header>
     <nav>
-      <ul>  
+      <ul>
         <li><a href="index.html">Mon travail</a></li>
         <li><a href="contact.html">Me contacter</a></li>
       </ul>
       <h1><a href="index.html">Elouan's Portfolio</a></h1>
       <ul>
-        <li><a href="https://www.instagram.com/eniluap1904">Instagram</a></li>
-        <li><a href="https://www.tiktok.com/@eniluap1904">TikTok</a></li>
+        <li><a href="https://www.instagram.com/eniluap1904" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        <li><a href="https://www.tiktok.com/@eniluap1904" target="_blank" rel="noopener noreferrer">TikTok</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
-    <section class ="gallery-grid">
+
+    <section class="gallery-grid">
       <figure>
         <img src="images/automobile/142A5220.jpg" alt="Audi R8, vue trois-quarts arrière droit">
+      </figure>
+
+      <figure class="span-2">
+        <video autoplay loop muted playsinline controls src="images/automobile/r8edit.mp4">
+          Votre navigateur ne supporte pas la lecture vidéo.
+        </video>
       </figure>
 
       <figure>
         <img src="images/automobile/142A5202.jpg" alt="Détail du bloc moteur de l’Audi R8">
       </figure>
 
-      <figure>
-        <img src="images/automobile/142A5552.jpg" alt="Ferrari Purosangue, vue trois-quarts avant gauche">
+
+    
+      <figure class="span-2">
+        <img src="images/automobile/142A5566.jpeg" alt="Ferrari Purosangue, vue de profil">
       </figure>
 
-      <figure>
+      <figure class="span-2">
+        <img src="images/automobile/142A5564.jpg" style="object-position: 0% 10%;"
+          alt="Ferrari Purosangue, vue trois-quarts arrière gauche">
+      </figure>
+
+      <figure class="span-2">
         <img src="images/automobile/142A5557.jpg" alt="Intérieur Ferrari Purosangue, vue sur le volant">
       </figure>
 
-      <figure>
-        <img src="images/automobile/142A5560.jpg" alt="Détail de l’échappement de la Ferrari Purosangue">
-      </figure>
 
-      <figure>
-        <img src="images/automobile/142A5564.jpg" alt="Ferrari Purosangue, trois-quarts arrière gauche en gros plan">
-      </figure>
 
-      <figure>
-        <img src="images/automobile/142A5566.jpg" alt="Ferrari Purosangue, vue trois-quarts arrière gauche">
-      </figure>
-
-      <figure>
-        <img src="images/automobile/142A4634.jpg" alt="Porsche, vue de profil">
-      </figure>
-
-      <figure>
+      <figure class="span-2">
         <img src="images/automobile/142A3896.jpg" alt="Détail du phare avant d’une Porsche">
       </figure>
 
-      <figure>
+      <figure class="span-2">
         <video autoplay loop muted playsinline controls src="images/automobile/142A5516.MP4">
           Votre navigateur ne supporte pas la lecture vidéo.
         </video>
       </figure>
-      <figure>
-        <video autoplay loop muted playsinline controls src="images/automobile/r8edit.mp4">
-          Votre navigateur ne supporte pas la lecture vidéo.
-        </video>
+
+      <figure class="span-2">
+        <img src="images/automobile/142A4634.jpg" style="object-position: 50% 100%;" alt="Porsche, vue de profil">
       </figure>
+
+
+
+
+
+
+
     </section>
 
-    <h2>Vous aimerez peut-être également</h2>
+    <section class="related-header">
+      <h2>Vous aimerez peut-être également</h2>
+    </section>
+
     <section class="related-gallery">
 
       <a href="evenement.html" class="gallery-card">
@@ -95,6 +107,7 @@
   <footer>
     <p>&copy; 2026 Elouan’s Portfolio</p>
   </footer>
+  <script src="lightbox.js" defer></script>
 </body>
 
 </html>

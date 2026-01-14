@@ -5,6 +5,9 @@
   <meta charset="utf-8">
   <title>ARCHITECTURE — Elouan’s Portfolio</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 
@@ -17,25 +20,25 @@
       </ul>
       <h1><a href="index.html">Elouan's Portfolio</a></h1>
       <ul>
-        <li><a href="https://www.instagram.com/eniluap1904">Instagram</a></li>
-        <li><a href="https://www.tiktok.com/@eniluap1904">TikTok</a></li>
+        <li><a href="https://www.instagram.com/eniluap1904" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        <li><a href="https://www.tiktok.com/@eniluap1904" target="_blank" rel="noopener noreferrer">TikTok</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
     <section class="gallery-grid">
-      <figure>
+      <figure class="span-2">
         <img object-position="center" src="images/architecture/142A3970.jpg" alt="Photo plongoir resto">
       </figure>
       <figure>
+        <img src="images/architecture/142A4003.jpg" style="transform: scale(1.05);" alt="Photo villa focus chien">
+      </figure>
+      <figure class="span-2">
         <img src="images/architecture/142A3971.jpg" alt="Photo plongoir resto focus bateau">
       </figure>
-      <figure>
-        <img src="images/architecture/142A4003.jpg" alt="Photo villa focus chien">
-      </figure>
-      <figure>
-        <img src="images/architecture/142A4010.jpg" alt="Photo villa avec chien">
+      <figure class="span-2">
+        <img src="images/architecture/142A4010.jpg" style="object-position: 50% 90%;" alt="Photo villa avec chien">
       </figure>
     </section>
 
@@ -62,6 +65,7 @@
     <p>&copy; 2026 Elouan's Portfolio</p>
   </footer>
 
+  <script src="lightbox.js" defer></script>
 </body>
 
 </html>
